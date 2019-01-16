@@ -26,11 +26,11 @@ to
 6. Connect to http://`<hostname`> or use your router to find the IP Address of the BionicCactus device.
 
 ### Calibration
-1. [Calibrate the soil moisture sensor](https://github.com/samsonmking/BionicCactus/wiki/SoilSensorCalibration)
-2. [Calibrate the water level sensor](https://github.com/samsonmking/BionicCactus/wiki/WaterLevelSensorCalibration)
-3. [Calibrate the pump](https://github.com/samsonmking/BionicCactus/wiki/PumpCalibration)
+1. [Calibrate the soil moisture sensor](https://github.com/samsonmking/BionicCactus/wiki/Soil-Sensor-Calibration)
+2. [Calibrate the water level sensor](https://github.com/samsonmking/BionicCactus/wiki/Water-Level-Sensor-Calibration)
+3. [Calibrate the pump](https://github.com/samsonmking/BionicCactus/wiki/Pump-Calibration)
 
 ### Configure Settings
-1. [Setup Watering System](https://github.com/samsonmking/BionicCactus/wiki/WateringSystemSettings)
-2. [Setup Lighting System](https://github.com/samsonmking/BionicCactus/wiki/LightSettings)
-3. [Setup Email Notifications](https://github.com/samsonmking/BionicCactus/wiki/EmailNotifications)
+1. [Setup Watering System](https://github.com/samsonmking/BionicCactus/wiki/Watering-System-Settings)
+2. [Setup Lighting System](https://github.com/samsonmking/BionicCactus/wiki/Light-Settings)
+3. [Setup Email Notifications](https://github.com/samsonmking/BionicCactus/wiki/Email-Notifications)
