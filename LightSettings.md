@@ -1,4 +1,5 @@
 ![Light Settings Page](https://github.com/samsonmking/BionicCactus/raw/master/images/bc_light.png)
+
 | Setting    | Description                                                                        |
 | ---------- | ---------------------------------------------------------------------------------- |
 | Enable     | Enable / Disable the lighting system                                               |
