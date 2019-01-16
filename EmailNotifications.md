@@ -1,4 +1,5 @@
 ![Email Settings Page](https://github.com/samsonmking/BionicCactus/raw/master/images/bc_email.png)
+
 | Setting | Description |
 | --- | --- |
 | Username | The SMTP server username encoded in base64. If needed, use this [converter](https://www.base64decode.org/).
