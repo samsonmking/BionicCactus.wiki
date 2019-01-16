@@ -4,7 +4,7 @@ Examples:
 
 8hr wet / 16 hr dry : Ensure the plant is properly watered 8 hours / day and allow 16 hr / day drying time. A good configuration for most house plants.
 
-8 hr wet / 160 hr dry : Water the plant once per week for 8 hrs. A good configuration for cactus.
+8 hr wet / 160 hr dry : Water the plant once per week for 8 hrs. A good configuration for a cactus.
 
 ![Watering Settings Page](https://github.com/samsonmking/BionicCactus/raw/master/images/bc_watering.png)
 
