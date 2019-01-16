@@ -1,8 +1,9 @@
 ![Watering Settings Page](https://github.com/samsonmking/BionicCactus/raw/master/images/bc_watering.png)
+
 | Setting | Description |
 |---|---|
 | Enable | Enable / Disable the watering system |
-| Dispersion Time | Immediatly after pumping, the moisture sensor may return an artifically high value, under the water has time to disperse into the soil. This setting defines the wait time between pumping cycles to prevent this issue |
+| Dispersion Time | Immediately after pumping, the moisture sensor may return an artifically high value, under the water has time to disperse into the soil. This setting defines the wait time between pumping cycles to prevent this issue |
 | Time At Moisture | For how many hours should the desired moisture level be maintained before entering the dry cycle. |
 | Dry Time | The duration of the dry cycle. A common house plant might use 12 hrs wet / 12 hrs dry, where as a cactus might use 6 hrs wet / 162 hrs dry |
 | Max Dispense | The largest volume of water that can be dispensed at any single time. Make sure this is low enough that it's not possible to flood the pot, causing water to run out the bottom |
